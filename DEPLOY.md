@@ -32,9 +32,9 @@ Build settings for **all** of them: build command `npm run build`, output dir `d
 All of this is wired and driven by env vars (see `.env.example`). With no keys set it's a
 safe no-op. Add the keys in your host's **Environment Variables** and redeploy to switch on:
 
-- **Meta Pixel** (`VITE_META_PIXEL_ID`) — fires `PageView`, `quiz_start`, `quiz_completed`,
-  `Lead` (result reached), `InitiateCheckout` (PDP click) and `CompleteRegistration` (email).
-- **Click-ID passthrough** — automatic. `utm_*`, `fbclid`, `gclid`, `_fbp`/`_fbc` are captured
+- **No Meta pixel.** No Meta pixel off Shopify (hard line 6). Landers and the quiz use PostHog only; fbclid and UTMs are forwarded on the store URL so the store's own Shopify pixel records the funnel. Never load pixel 3813384208943708
+  or send Meta events (browser or CAPI). Quiz events go to PostHog (and GA4 if set) only.
+- **Click-ID passthrough** — automatic. `utm_*`, `fbclid`, `gclid` are captured
   and **appended to the Shopify PDP links**, so ad conversions attribute correctly. (No key needed.)
 - **GA4** (`VITE_GA4_ID`) — mirrors the same events to Google Analytics.
 - **Email capture → Klaviyo** (`VITE_KLAVIYO_PUBLIC_KEY` + `VITE_KLAVIYO_LIST_ID`) — the

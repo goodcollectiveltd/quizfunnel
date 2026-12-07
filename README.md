@@ -76,6 +76,6 @@ Source & captions: `company-context/image-bank/INDEX.md`. To re-crop from full-r
    states the price. If you want price on-page, add it to `products.ts`.
 3. **Email capture** — the optional "email me the plan" field is UI-only. Wire it
    to your list (Klaviyo/Shopify) — see the `TODO` in `Result.tsx`.
-4. **Analytics** — no Meta Pixel / UTM passthrough yet (add for ad attribution).
+4. **Analytics** — PostHog only. No Meta pixel off Shopify (hard line 6); fbclid and UTMs are forwarded on the store URL.
 5. **Full names in proof** — reviews are from public platforms; confirm before
    using full names in paid ads (per the testimonials bank note).

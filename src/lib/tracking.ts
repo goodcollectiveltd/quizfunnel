@@ -91,6 +91,6 @@ export function track(event: string, params: Record<string, unknown> = {}) {
   const w = window as AnyWin;
   if (GA4_ID && w.gtag) w.gtag("event", event, params);
   // PostHog runs in every environment (loaded in index.html), so quiz analytics
-  // and heatmaps work in dev too, not just prod like the Meta pixel.
+  // and heatmaps work in dev too, not just prod.
   w.posthog?.capture(event, params);
 }
