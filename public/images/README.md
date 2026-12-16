@@ -23,7 +23,7 @@ the SymptomLander offer card + the quiz `Result` product block. Right now those 
 
 Suggested: add `image?: string` (OPTIONAL) to the `Symptom` interface (`src/data/symptoms.ts`).
 **`scooting` and `tear-staining` have NO photo** — no usable stock exists for them (see
-`company-context/image-bank/INDEX.md`), so render the section text-only when `image` is undefined.
+`company-context/image-bank/image-bank-catalogue.md`), so render the section text-only when `image` is undefined.
 
 ## Vet (trust)
 | Web path | Use |

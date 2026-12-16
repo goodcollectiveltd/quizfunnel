@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Official Good for Pets swatch — see company-context/visual-identity.md
+        // Official Good for Pets swatch — see company-context/brand-assets/visual-identity.md
         brand: {
           red: "#EF3824", // Primary — hero colour, CTAs, accents
           ink: "#282C5F", // Deep navy — headings / body text
